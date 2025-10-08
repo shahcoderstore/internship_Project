@@ -1,0 +1,127 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  /* full screen */
+  overflow: hidden;
+  /* z-index: 1; */
+}
+
+/* Background slider */
+.slider {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+
+
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+/* Overlay content */
+.overlay {
+  position: relative;
+
+  z-index: 121;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  padding: 0 60px;
+  color: white;
+}
+
+.left-content {
+ 
+  /* max-width: 500px; */
+  padding: 20px 30px;
+  width: 50%;
+}
+
+.left-content h2 {
+  font-size: 60px;
+  font-weight: bold;
+  line-height: 66px;
+}
+
+.left-content p {
+  margin: 20px 0;
+  font-size: 16px;
+  line-height: 28px;
+color: rgb(214, 214, 214);
+  font-weight: 400;
+}
+
+.btn-dark {
+  background:#22242B ;
+  
+  color: #FFFFFF;
+  padding: 22px 35px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Form on right side */
+.right-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+
+  background: #22242B;
+  padding: 70px 30px;
+  border-radius: 5px;
+  width: 50%;
+  height: 30rem;
+}
+
+.right-form input {
+  width: 100%;
+  padding: 18px;
+  margin: 10px 0;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.right-form p {
+  font-size: 11px;
+  margin: 10px 0 20px;
+  color: #ccc;
+  font-style: italic;
+  line-height: 22px;
+  color: #74757B;
+}
+
+.btn-orange {
+  background: #F43F00;
+  font-size: 14px;
+  color: white;
+  padding: 22px 35px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-weight: 600;
+}

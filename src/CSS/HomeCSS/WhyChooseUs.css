@@ -1,0 +1,99 @@
+.choose-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fff;
+}
+
+.choose-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+.choose-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.choose-card {
+  width: 280px;
+  text-align: center;
+}
+
+.icon-circle {
+  width: 80px;
+  height: 80px;
+  border: 2px solid orangered;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  margin: 0 auto 15px;
+  color: orangered;
+}
+
+.choose-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.choose-card p {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.apply-btn {
+  margin-top: 40px;
+  background: orangered;
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 25px 47px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.apply-btn:hover {
+  background: #d63b00;
+}
+
+
+/*****************  "Bank-Loan"***************************/
+
+.Bank-Loan {
+  background-color: #E4E4E4;
+  text-align: center;
+  padding: 60px 20px;
+
+}
+
+.Bank-Loan h2 {
+  font-size: 48px;
+  line-height: 57px;
+
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.Bank-Loan h2 strong {
+  font-weight: 900;
+  color: RGB(244, 63, 0);
+
+}
+.Bank-Loan p {
+  line-height: 21.6px;
+  font-size: 18px;
+  
+  color:RGB(116, 117, 123);
+ 
+}

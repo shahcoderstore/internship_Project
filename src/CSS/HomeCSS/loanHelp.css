@@ -1,0 +1,64 @@
+.loan-help {
+  background: #1e1f26;
+  color: #fff;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.loan-help-title {
+  font-size: 32px;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.loan-help-text {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  
+  margin: 0 auto 50px;
+  text-align: left;
+}
+
+.loan-help-text p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #bbb;
+}
+
+.loan-help-list {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.loan-help-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.loan-help-list li {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  font-weight: 600;
+  margin-bottom: 18px;
+  font-size: 15px;
+}
+
+.loan-help-list .icon {
+  width: 35px;
+  height: 35px;
+  background: orangered;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 12px;
+  font-size: 14px;
+}

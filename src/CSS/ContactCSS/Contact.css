@@ -1,0 +1,126 @@
+.contact_secssion {
+ 
+    width: 100%;
+    padding: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    justify-content: center;
+
+
+}
+
+.Contactleft_side {
+
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding: 10px;
+
+}
+
+.Contactleft_side h2 {
+    color: #22242B;
+    font-size: 36px;
+    line-height: 43px;
+    font-weight: 700;
+}
+
+.Contactleft_side p {
+    color: #74757B;
+    font-size: 14px;
+    line-height: 28px;
+    font-weight: 400;
+}
+
+.Contactleft_side ul {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+}
+
+.Contactleft_side ul li {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+
+}
+
+.social_container {
+    display: flex;
+    gap: 0.6rem;
+    align-items: center;
+    justify-content: start;
+}
+
+.Contactright_side {
+
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap: 2.6rem;
+    padding: 0px 50px;
+}
+
+.Contactright_side input {
+
+    width: 200px;
+    height: 50px;
+    background-color: #EBF0F3;
+    padding: 15px;
+    font-style: italic;
+    font-size: 14px;
+    outline: none;
+}
+
+.Contactright_side div {
+
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+}
+
+.Contactright_side div input {
+    width: 50%;
+    outline: none;
+    height: 60px;
+}
+
+.Contactright_side input[name="subject"] {
+    width: 100%;
+    height: 60px;
+
+}
+
+.Contactright_side input[name="message"] {
+    width: 100%;
+    height: 220px;
+    text-align: start;
+
+
+}
+
+.Contactright_side button {
+    background-color: #F43F00;
+    color: white;
+    padding: 22px 35px;
+    border-radius: 60px;
+    font-weight: 600;
+    font: 14px;
+    cursor: pointer;
+
+}
+
+.map_section {
+    width: 100%;
+    padding: 10px 60px;
+    height: 680px;
+}

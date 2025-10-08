@@ -1,0 +1,151 @@
+.All_content {
+   
+    padding: 20px 30px;
+}
+
+
+.main_Boundry {
+    padding: 20px;
+ 
+    display: flex;
+    align-items: start;
+    justify-content: start;
+}
+
+.sections {
+ 
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap: 1.5rem;
+    margin: 3rem 0px;
+}
+
+.sections img {
+    width: 100%;
+    height: 24rem;
+    object-fit:contain;
+
+}
+
+.date {
+    color: #FFFFFF;
+    background-color: RGB(244, 63, 0);
+    font-size: 12px;
+    line-height: 13.2px;
+    font-weight: 700;
+    padding: 13px 30px;
+    border-radius: 100px;
+}
+
+.heading {
+    color: RGB(34, 36, 43);
+    line-height: 28.8px;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: .6rem;
+    justify-content: start;
+    align-items: start;
+
+}
+
+li {
+    color: RGB(178, 180, 189);
+    font-size: 12px;
+    line-height: 16.5px;
+    font-weight: 600;
+}
+
+.description {
+    color: RGB(116, 117, 123);
+    font-size: 14px;
+    line-height: 28px;
+    font-weight: 400;
+}
+
+.buttonstyle {
+    color: #ff4400;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.right_Side {
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    align-items: start;
+    gap: 4rem;
+    width: 70%;
+    margin: 3rem 1rem;
+    padding: 0px 1rem;
+  
+
+}
+
+.search-con {
+    background-color: #EBF0F3;
+    width: 98%;
+    height: 4rem;
+    border-bottom: 3px solid #ff4400;
+    display: flex;
+    gap: 8px;
+    justify-content: space-around;
+    align-items: start;
+    padding: 20px;
+}
+
+.input {
+    width: 90%;
+    height: 2rem;
+  
+    outline: none;
+    background: none;
+    border: none;
+    font-size: 16px;
+}
+
+.categories_section {
+     display: flex;
+    justify-content: start;
+    flex-direction: column;
+    align-items: start;
+    gap: 2rem;
+}
+.categories_section p{
+    color:#74757B ;
+    font-size: 14px;
+    line-height: 21px;
+    font-weight: 400;
+    margin-bottom: 1rem;
+} 
+.types {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+
+}
+.types p{
+    background-color: #DBE7F1;
+    font-size: 14px;
+    line-height: 21px;
+    font-weight: 400;
+    padding: 10px 13px;
+    border-radius: 1rem;
+    color: rgb(107, 107, 107);
+    cursor: pointer;
+}
+.right_Side img{
+    width: 100%;
+    height: 25rem;
+    object-fit:fill;
+    background-repeat: no-repeat;
+}

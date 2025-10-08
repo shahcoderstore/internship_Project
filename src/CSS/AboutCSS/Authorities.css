@@ -1,0 +1,43 @@
+.authorities_section {
+    /* border: 3px solid red; */
+    width: 100%;
+    height: auto;
+    padding: 80px 50px;
+}
+
+.authorities_section .h2 {
+    color: #22242B;
+    text-align: center;
+    font-size: 36px;
+    line-height: 43px;
+    margin-bottom: 4rem;
+}
+
+.authorities_container {
+    /* border: 3px solid purple; */
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: s;
+}
+
+.authorities_card {
+    gap: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+
+.authorities_card button {
+    color: #F53E00;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 900;
+    background-color: white;
+    cursor: pointer;
+}
+p{
+    
+    text-align: start;
+}
