@@ -14,7 +14,6 @@
 }
 
 .clients_container {
-   
     display: flex;
     justify-content: center;
     align-items: center;
@@ -31,7 +30,6 @@
     align-items: center;
     flex-direction: column;
     gap: 30px;
-   
     padding: 10px;
     background-color: none;
 }
@@ -42,9 +40,194 @@ p {
     font-weight: 500;
     text-align: center;
 }
+
 p span {
     color: #F43F00;
     font-weight: 900;
     font-size: 14px;
     line-height: 28px;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Large Tablets */
+@media (max-width: 1024px) {
+    .our_clients_section {
+        padding: 45px 0;
+    }
+    
+    .our_clients_section h2 {
+        font-size: 32px;
+        margin-bottom: 25px;
+    }
+    
+    .clients_container {
+        gap: 40px;
+    }
+    
+    .client_card {
+        width: 220px;
+        height: 320px;
+        gap: 25px;
+    }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+    .our_clients_section {
+        padding: 40px 20px;
+    }
+    
+    .our_clients_section h2 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+    
+    .clients_container {
+        gap: 30px;
+    }
+    
+    .client_card {
+        width: 200px;
+        height: 300px;
+        gap: 20px;
+    }
+    
+    p {
+        line-height: 26px;
+        font-size: 14px;
+    }
+    
+    p span {
+        font-size: 13px;
+        line-height: 26px;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 600px) {
+    .our_clients_section {
+        padding: 35px 15px;
+    }
+    
+    .our_clients_section h2 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+    
+    .clients_container {
+        gap: 25px;
+        flex-direction: column;
+    }
+    
+    .client_card {
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        min-height: 250px;
+        gap: 15px;
+        padding: 20px 15px;
+    }
+    
+    p {
+        line-height: 24px;
+        font-size: 13px;
+    }
+    
+    p span {
+        font-size: 12px;
+        line-height: 24px;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 480px) {
+    .our_clients_section {
+        padding: 30px 10px;
+    }
+    
+    .our_clients_section h2 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+    
+    .clients_container {
+        gap: 20px;
+    }
+    
+    .client_card {
+        max-width: 100%;
+        min-height: 220px;
+        padding: 15px 10px;
+        gap: 12px;
+    }
+    
+    p {
+        line-height: 22px;
+        font-size: 12px;
+    }
+    
+    p span {
+        font-size: 11px;
+        line-height: 22px;
+    }
+}
+
+/* Very Small Mobile Devices */
+@media (max-width: 320px) {
+    .our_clients_section {
+        padding: 25px 5px;
+    }
+    
+    .our_clients_section h2 {
+        font-size: 20px;
+    }
+    
+    .clients_container {
+        gap: 15px;
+    }
+    
+    .client_card {
+        min-height: 200px;
+        padding: 12px 8px;
+        gap: 10px;
+    }
+    
+    p {
+        line-height: 20px;
+        font-size: 11px;
+    }
+    
+    p span {
+        font-size: 10px;
+        line-height: 20px;
+    }
+}
+
+/* Landscape Mode for Mobile */
+@media (max-height: 600px) and (orientation: landscape) {
+    .our_clients_section {
+        padding: 30px 15px;
+    }
+    
+    .client_card {
+        min-height: 200px;
+        height: auto;
+    }
+    
+    .clients_container {
+        gap: 20px;
+    }
+}
+
+/* Wide Screens */
+@media (min-width: 1400px) {
+    .clients_container {
+        gap: 60px;
+    }
+    
+    .client_card {
+        width: 280px;
+        height: 380px;
+    }
 }
