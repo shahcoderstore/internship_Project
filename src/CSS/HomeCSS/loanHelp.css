@@ -1,4 +1,8 @@
 .loan-help {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.6rem;
   background: #1e1f26;
   color: #fff;
   padding: 60px 40px;
@@ -15,7 +19,7 @@
   display: flex;
   justify-content: center;
   gap: 60px;
-  
+
   margin: 0 auto 50px;
   text-align: left;
 }
@@ -27,15 +31,23 @@
 }
 
 .loan-help-list {
+
   display: flex;
   justify-content: center;
-  flex-direction: column;
+  align-items: center;
+
   width: 100%;
   gap: 60px;
-  flex-wrap: wrap;
+  /* flex-wrap: wrap; */
 }
 
 .loan-help-list ul {
+  display: flex;
+  align-items:start;
+  flex-direction: column;
+  justify-content: start;
+
+  flex: 1;
   list-style: none;
   padding: 0;
   margin: 0;
@@ -44,10 +56,12 @@
 .loan-help-list li {
   display: flex;
   align-items: center;
-  flex-direction: column;
+  flex-direction: row;
   font-weight: 600;
   margin-bottom: 18px;
-  font-size: 15px;
+  font-size: 18px;
+  line-height: 27px;
+  color: #FFFFFF;
 }
 
 .loan-help-list .icon {
