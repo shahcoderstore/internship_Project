@@ -52,20 +52,34 @@ function Header() {
                 </div>
                 <button onClick={sliderController}><span>MENU </span><HiOutlineViewList style={{ fontSize: "1.2rem" }} /></button>
                 <div className="sidebar">
-                    <a href="#">Home</a>
-                    <a href="#">About Us</a>
+                    <li><NavLink to="/" onTouchEnd={(e) => {
+                        e.preventDefault();
+                        window.location.href = '/home';
+                    }} >Home </NavLink></li>
+                    <li><NavLink to="/About"  onTouchEnd={(e) => {
+          e.preventDefault();
+          window.location.href = '/About';
+        }}>About Us</NavLink></li>
+
+
 
                     <div className="dropdown"  >
                         <a href="#" onClick={() => setHref(!href)}>Pages ▼</a>
                         <div className="dropdown-content " style={href ? { display: "flex" } : { display: "none" }}>
-                            <a href="#">About Us</a>
+
                             <a href="#">Loans</a>
                             <a href="#">Elements</a>
                         </div>
                     </div>
 
-                    <a href="#">News</a>
-                    <a href="#">Contact</a>
+                    <li><NavLink to="/News" onTouchEnd={(e) => {
+          e.preventDefault();
+          window.location.href = '/News';
+        }} >News</NavLink></li>
+                    <li><NavLink to="/Contact" onTouchEnd={(e) => {
+          e.preventDefault();
+          window.location.href = '/Contact';
+        }} >Contact</NavLink></li>
                 </div>
 
             </div>
