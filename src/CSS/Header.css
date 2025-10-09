@@ -1,12 +1,11 @@
 .header-container {
+    max-width: 100%;
     position: relative;
     width: 100%;
     height: 100%;
-   
     padding-left: 53px;
     background-color: black;
     z-index: 999;
-    /* overflow: hidden; */
 }
 
 .upper_Level {
@@ -25,7 +24,6 @@ nav {
 }
 
 nav ul {
-    /* border: 3px solid black; */
     display: flex;
     list-style: none;
     width: 50%;
@@ -33,7 +31,6 @@ nav ul {
     justify-content: space-around;
     align-items: center;
     margin-left: 1.6rem;
-
 }
 
 .pages {
@@ -44,9 +41,9 @@ nav ul {
     font-weight: 500;
     transition: all 0.3s ease-in-out;
 }
-.pages:hover{
-      color: red;
-    
+
+.pages:hover {
+    color: red;
 }
 
 nav ul li a {
@@ -67,13 +64,11 @@ nav ul li a.active {
     transform: scale(1.1);
 }
 
-
 .header_right {
     width: 38%;
     display: flex;
     align-items: center;
     justify-content: end;
-
 }
 
 .header_phone_container {
@@ -85,16 +80,12 @@ nav ul li a.active {
     padding: 35px;
     column-gap: 10px;
     height: 80px;
-
 }
 
 .header_phone_container p {
-
     font-size: 16px;
     font-weight: 700;
-    /* border: 3px solid white; */
     text-align: center;
-    /* width: 110px; */
 }
 
 .header_phone {
@@ -104,17 +95,14 @@ nav ul li a.active {
     color: white;
     font-size: 20px;
     font-weight: 500;
-
 }
 
 .header_phone p {
     text-decoration: none;
     list-style: none;
-
 }
 
 .header_phone_number {
-
     display: flex;
     align-items: center;
     justify-content: center;
@@ -128,7 +116,6 @@ nav ul li a.active {
 
 .header_phone_number h4 {
     width: 100%;
-
 }
 
 .down_Level {
@@ -145,8 +132,6 @@ nav ul li a.active {
     overflow: hidden;
     transition: all 0.3s ease-in-out;
 }
-
-
 
 .down_Level .dropdown-menu {
     position: absolute;
@@ -203,9 +188,7 @@ nav ul li a.active {
     margin-left: 53px;
     border: none;
     cursor: pointer;
-
 }
-
 
 .sidebar {
     position: absolute;
@@ -219,7 +202,6 @@ nav ul li a.active {
     color: white;
     text-decoration: none;
     padding: 8px 12px;
-    /* transition: background 0.2s; */
 }
 
 .sidebar a:hover {
@@ -234,7 +216,6 @@ nav ul li a.active {
     display: none;
     flex-direction: column;
     margin-left: 15px;
-    /* indent sub items */
 }
 
 .dropdown-content a {
@@ -243,4 +224,161 @@ nav ul li a.active {
 
 .dropdown:hover .dropdown-content {
     display: flex;
+}
+
+/* Mobile Menu Toggle (Hamburger) */
+.mobile-menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 25px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 1000;
+}
+
+.mobile-menu-toggle span {
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    transition: all 0.3s linear;
+}
+
+/* Responsive Design */
+/* Tablets */
+
+
+@media (max-width: 1024px) {
+    .upper_Level {
+        justify-content: space-around;
+        align-items: center;
+        height: 5rem;
+
+    }
+
+    .header-container {
+        padding-left: 30px;
+    }
+
+    nav {
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    nav ul {
+
+        width: 80%;
+
+    }
+
+    .header_right {
+        display: none;
+    }
+
+    .header_phone_container {
+        padding: 25px;
+    }
+
+    .header_phone {
+        font-size: 18px;
+    }
+
+    .down_Level {
+        width: 92%;
+    }
+}
+
+/* Small Tablets */
+@media (max-width: 768px) {
+    .header-container {
+        max-width: 100%;
+        position: relative;
+        width: 100%;
+    }
+
+    .upper_Level {
+        display: flex;
+        justify-content: start;
+        /* border: 3px solid blue; */
+    }
+
+    .upper_Level img {
+        z-index: 100;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .header_right {
+        width: 50%;
+    }
+
+
+    .down_Level {
+        position: absolute;
+        top: 20%;
+        right: 0%;
+        width: 100%;
+        height: 100%;
+        /* width: 90%; */
+    }
+
+    .down_Level .dropdown-menu {
+        left: 25%;
+        width: 180px;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 480px) {
+
+     .header-container {
+        max-width: 100%;
+        overflow-x: hidden;
+        position: relative;
+        width: 100%;
+    }
+}
+
+/* Very Small Mobile Devices */
+@media (max-width: 320px) {
+    .header-container {
+        padding: 0 10px;
+    }
+
+    .header_phone_container {
+        padding: 10px;
+    }
+
+    .header_phone {
+        font-size: 12px;
+    }
+
+    .header_phone_container p {
+        font-size: 11px;
+    }
+
+    .pages,
+    nav ul li a {
+        font-size: 14px;
+    }
+}
+
+/* Landscape Orientation for Mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+    nav ul {
+        max-height: 200px;
+        overflow-y: auto;
+    }
+
+    nav ul li {
+        padding: 10px 0;
+    }
 }
