@@ -341,7 +341,7 @@ nav ul li a.active {
 
      .header-container {
         max-width: 100%;
-        overflow-x: hidden;
+        
         position: relative;
         width: 100%;
     }
