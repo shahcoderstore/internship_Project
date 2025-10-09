@@ -66,20 +66,17 @@
   background: #d63b00;
 }
 
-
 /*****************  "Bank-Loan"***************************/
 
 .Bank-Loan {
   background-color: #E4E4E4;
   text-align: center;
   padding: 60px 20px;
-
 }
 
 .Bank-Loan h2 {
   font-size: 48px;
   line-height: 57px;
-
   font-weight: 600;
   margin-bottom: 10px;
   color: #222;
@@ -88,12 +85,211 @@
 .Bank-Loan h2 strong {
   font-weight: 900;
   color: RGB(244, 63, 0);
-
 }
+
 .Bank-Loan p {
+  text-align: center;
   line-height: 21.6px;
   font-size: 18px;
+  color: RGB(116, 117, 123);
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .choose-title {
+    font-size: 28px;
+    margin-bottom: 35px;
+  }
   
-  color:RGB(116, 117, 123);
- 
+  .choose-container {
+    gap: 30px;
+  }
+  
+  .choose-card {
+    width: 250px;
+  }
+  
+  .Bank-Loan h2 {
+    font-size: 42px;
+    line-height: 50px;
+  }
+  
+  .Bank-Loan p {
+    font-size: 17px;
+    line-height: 20px;
+  }
+}
+
+/* Small Tablets */
+@media (max-width: 768px) {
+  .choose-section {
+    padding: 50px 20px;
+  }
+  
+  .choose-title {
+    font-size: 26px;
+    margin-bottom: 30px;
+  }
+  
+  .choose-container {
+    gap: 25px;
+  }
+  
+  .choose-card {
+    width: 220px;
+  }
+  
+  .icon-circle {
+    width: 70px;
+    height: 70px;
+    font-size: 22px;
+  }
+  
+  .choose-card h3 {
+    font-size: 17px;
+  }
+  
+  .choose-card p {
+    font-size: 13px;
+  }
+  
+  .apply-btn {
+    padding: 22px 40px;
+    font-size: 15px;
+  }
+  
+  .Bank-Loan {
+    padding: 50px 20px;
+  }
+  
+  .Bank-Loan h2 {
+    font-size: 36px;
+    line-height: 44px;
+  }
+  
+  .Bank-Loan p {
+    font-size: 16px;
+    line-height: 19px;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 600px) {
+  .choose-section {
+    padding: 40px 15px;
+  }
+  
+  .choose-title {
+    font-size: 24px;
+    margin-bottom: 25px;
+  }
+  
+  .choose-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  
+  .choose-card {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .icon-circle {
+    width: 65px;
+    height: 65px;
+    font-size: 20px;
+  }
+  
+  .choose-card h3 {
+    font-size: 16px;
+  }
+  
+  .choose-card p {
+    font-size: 14px;
+  }
+  
+  .apply-btn {
+    width: 100%;
+    max-width: 250px;
+    padding: 20px 30px;
+    font-size: 14px;
+    margin-top: 30px;
+  }
+  
+  .Bank-Loan {
+    padding: 40px 15px;
+  }
+  
+  .Bank-Loan h2 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+  
+  .Bank-Loan p {
+    font-size: 15px;
+    line-height: 18px;
+  }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 375px) {
+  .choose-section {
+    padding: 30px 10px;
+  }
+  
+  .choose-title {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+  
+  .choose-card {
+    max-width: 100%;
+  }
+  
+  .icon-circle {
+    width: 60px;
+    height: 60px;
+    font-size: 18px;
+  }
+  
+  .apply-btn {
+    padding: 18px 25px;
+    font-size: 13px;
+  }
+  
+  .Bank-Loan {
+    padding: 30px 10px;
+  }
+  
+  .Bank-Loan h2 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+  
+  .Bank-Loan p {
+    font-size: 14px;
+    line-height: 17px;
+  }
+}
+
+/* Landscape Mode for Mobile */
+@media (max-height: 600px) and (orientation: landscape) {
+  .choose-section {
+    padding: 40px 20px;
+  }
+  
+  .Bank-Loan {
+    padding: 40px 20px;
+  }
+  
+  .choose-container {
+    gap: 20px;
+  }
+  
+  .choose-card {
+    width: 200px;
+  }
 }
