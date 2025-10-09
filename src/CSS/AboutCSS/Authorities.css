@@ -1,5 +1,4 @@
 .authorities_section {
-    /* border: 3px solid red; */
     width: 100%;
     height: auto;
     padding: 80px 50px;
@@ -14,11 +13,10 @@
 }
 
 .authorities_container {
-    /* border: 3px solid purple; */
     display: flex;
     gap: 20px;
     align-items: center;
-    justify-content: s;
+    justify-content: space-between;
 }
 
 .authorities_card {
@@ -36,8 +34,134 @@
     font-weight: 900;
     background-color: white;
     cursor: pointer;
+    border: none;
+    padding: 0;
 }
-p{
-    
+
+p {
     text-align: start;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Large Tablets */
+@media (max-width: 1024px) {
+    .authorities_section {
+        padding: 70px 40px;
+    }
+    
+    .authorities_section .h2 {
+        font-size: 32px;
+        line-height: 38px;
+        margin-bottom: 3.5rem;
+    }
+    
+    .authorities_container {
+        gap: 15px;
+    }
+    
+    .authorities_card {
+        gap: 1.8rem;
+    }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+    .authorities_section {
+        padding: 60px 30px;
+    }
+    
+    .authorities_section .h2 {
+        font-size: 28px;
+        line-height: 34px;
+        margin-bottom: 3rem;
+    }
+    
+    .authorities_container {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .authorities_card {
+        width: 100%;
+        max-width: 500px;
+        align-items: center;
+        text-align: center;
+        gap: 1.5rem;
+    }
+    
+    p {
+        text-align: center;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 480px) {
+    .authorities_section {
+        padding: 50px 20px;
+    }
+    
+    .authorities_section .h2 {
+        font-size: 24px;
+        line-height: 30px;
+        margin-bottom: 2.5rem;
+    }
+    
+    .authorities_container {
+        gap: 25px;
+    }
+    
+    .authorities_card {
+        gap: 1.2rem;
+        max-width: 100%;
+    }
+    
+    .authorities_card button {
+        font-size: 15px;
+        line-height: 22px;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 320px) {
+    .authorities_section {
+        padding: 40px 15px;
+    }
+    
+    .authorities_section .h2 {
+        font-size: 22px;
+        line-height: 28px;
+        margin-bottom: 2rem;
+    }
+    
+    .authorities_container {
+        gap: 20px;
+    }
+    
+    .authorities_card {
+        gap: 1rem;
+    }
+    
+    .authorities_card button {
+        font-size: 14px;
+        line-height: 20px;
+    }
+}
+
+/* Landscape Mode for Mobile */
+@media (max-height: 600px) and (orientation: landscape) {
+    .authorities_section {
+        padding: 40px 30px;
+    }
+    
+    .authorities_container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .authorities_card {
+        width: 45%;
+        min-width: 200px;
+    }
 }
