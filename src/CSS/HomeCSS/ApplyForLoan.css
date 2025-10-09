@@ -1,16 +1,13 @@
 .applyForLoan_Container {
-  /* border: 3px solid #e61010; */
     width: 100%;
     height: auto;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-
 }
 
 .upper_level {
-   
     width: 90%;
     height: auto;
     display: flex;
@@ -18,30 +15,25 @@
     align-items: center;
     flex-direction: row;
     margin: 20px 0px;
-    /* padding: 20px 0px; */
     gap: 20px;
 }
 
 .left_side {
-  
     width: 100%;
     height: auto;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-
 }
 
 .left_side img {
     width: 100%;
-    /* height: auto; */
     border-radius: 10px;
     margin: 20px 0px;
 }
 
 .right_side {
-  
     width: 100%;
     height: auto;
     display: flex;
@@ -64,21 +56,19 @@
     line-height: 28px;
     font-weight: 400;
     color: RGB(116, 117, 123);
-
 }
+
 .right_side button {
-    
     background-color: white;
     color: #F43F00;
     border: none;
-   font-weight: 900;
-   line-height: 24px;
+    font-weight: 900;
+    line-height: 24px;
     font-size: 16px;
     cursor: pointer;
 }
 
 .Lower_level {
-   
     width: 90%;
     height: auto;
     display: flex;
@@ -86,8 +76,160 @@
     align-items: center;
     flex-direction: row;
     margin: 20px 0px;
-    /* padding: 20px 0px; */
     gap: 20px;
 }
 
+/* ========== RESPONSIVE DESIGN ========== */
 
+/* Tablets */
+@media (max-width: 1024px) {
+    .upper_level, .Lower_level {
+        width: 95%;
+        gap: 15px;
+    }
+    
+    .right_side h2 {
+        font-size: 32px;
+        line-height: 38px;
+    }
+    
+    .right_side p {
+        font-size: 13px;
+        line-height: 26px;
+    }
+}
+
+/* Small Tablets */
+@media (max-width: 768px) {
+    .applyForLoan_Container{
+       
+    }
+    .upper_level {
+        width: 100%;
+        flex-direction: column;
+        margin: 15px 0px;
+    }
+    .upper_level .left_side{
+        width: 80%;
+       
+
+    }
+    .upper_level .right_side{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+        width: 80%;
+       
+
+    }
+
+    
+    .Lower_level {
+         width: 100%;
+      
+        margin: 15px 0px;
+        flex-direction: column-reverse;
+        margin: 15px 0px;
+    }
+    
+   .Lower_level .left_side{
+        width: 80%;
+       
+
+    }
+    .Lower_level .right_side{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+        width: 80%;
+       
+
+    }
+    
+    .right_side {
+        align-items: center;
+        text-align: center;
+    }
+    
+    .right_side h2 {
+        font-size: 28px;
+        line-height: 34px;
+        text-align: center;
+    }
+    
+    .right_side p {
+        font-size: 14px;
+        line-height: 24px;
+        text-align: center;
+    }
+    
+    .left_side img {
+        margin: 15px 0px;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 480px) {
+    .applyForLoan_Container {
+        padding: 0 10px;
+    }
+    
+    .upper_level, .Lower_level {
+        width: 100%;
+        margin: 10px 0px;
+        gap: 10px;
+    }
+    
+    .right_side h2 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+    
+    .right_side p {
+        font-size: 13px;
+        line-height: 22px;
+    }
+    
+    .right_side button {
+        font-size: 14px;
+        line-height: 20px;
+        padding: 10px 0;
+    }
+    
+    .left_side img {
+        margin: 10px 0px;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 320px) {
+    .right_side h2 {
+        font-size: 22px;
+        line-height: 28px;
+    }
+    
+    .right_side p {
+        font-size: 12px;
+        line-height: 20px;
+    }
+    
+    .right_side button {
+        font-size: 13px;
+    }
+}
+
+/* Landscape Mode for Mobile */
+@media (max-height: 600px) and (orientation: landscape) {
+    .upper_level, .Lower_level {
+        gap: 15px;
+    }
+    
+    .right_side h2 {
+        font-size: 26px;
+        line-height: 32px;
+    }
+    
+    .left_side img {
+        margin: 10px 0px;
+    }
+}
