@@ -1,19 +1,15 @@
 .All_content {
-   
     padding: 20px 30px;
 }
 
-
 .main_Boundry {
     padding: 20px;
- 
     display: flex;
     align-items: start;
     justify-content: start;
 }
 
 .sections {
- 
     display: flex;
     flex-direction: column;
     align-items: start;
@@ -25,8 +21,7 @@
 .sections img {
     width: 100%;
     height: 24rem;
-    object-fit:contain;
-
+    object-fit: contain;
 }
 
 .date {
@@ -53,7 +48,6 @@ ul {
     gap: .6rem;
     justify-content: start;
     align-items: start;
-
 }
 
 li {
@@ -87,8 +81,6 @@ li {
     width: 70%;
     margin: 3rem 1rem;
     padding: 0px 1rem;
-  
-
 }
 
 .search-con {
@@ -106,7 +98,6 @@ li {
 .input {
     width: 90%;
     height: 2rem;
-  
     outline: none;
     background: none;
     border: none;
@@ -114,26 +105,28 @@ li {
 }
 
 .categories_section {
-     display: flex;
+    display: flex;
     justify-content: start;
     flex-direction: column;
     align-items: start;
     gap: 2rem;
 }
-.categories_section p{
-    color:#74757B ;
+
+.categories_section p {
+    color: #74757B;
     font-size: 14px;
     line-height: 21px;
     font-weight: 400;
     margin-bottom: 1rem;
-} 
+}
+
 .types {
     display: flex;
     flex-wrap: wrap;
     gap: .4rem;
-
 }
-.types p{
+
+.types p {
     background-color: #DBE7F1;
     font-size: 14px;
     line-height: 21px;
@@ -143,9 +136,237 @@ li {
     color: rgb(107, 107, 107);
     cursor: pointer;
 }
-.right_Side img{
+
+.right_Side img {
     width: 100%;
     height: 25rem;
-    object-fit:fill;
+    object-fit: fill;
     background-repeat: no-repeat;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Large Tablets */
+@media (max-width: 1024px) {
+    .All_content {
+        padding: 20px 25px;
+    }
+    
+    .main_Boundry {
+        padding: 15px;
+    }
+    
+    .right_Side {
+        width: 65%;
+        gap: 3rem;
+        margin: 2rem 0.5rem;
+    }
+    
+    .sections img {
+        height: 20rem;
+    }
+    
+    .right_Side img {
+        height: 22rem;
+    }
+    
+    .heading {
+        font-size: 22px;
+        line-height: 26px;
+    }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+    .All_content {
+        padding: 15px 20px;
+    }
+    
+    .main_Boundry {
+        flex-direction: column;
+        padding: 10px;
+    }
+    
+    .sections {
+        width: 100%;
+        margin: 2rem 0px;
+        gap: 1.2rem;
+    }
+    
+    .right_Side {
+        width: 100%;
+        margin: 1rem 0;
+        padding: 0;
+        gap: 3rem;
+    }
+    
+    .sections img {
+        height: 18rem;
+    }
+    
+    .right_Side img {
+        height: 20rem;
+        object-fit: cover;
+    }
+    
+    .search-con {
+        width: 100%;
+        height: 3.5rem;
+        padding: 15px;
+    }
+    
+    .input {
+        font-size: 14px;
+    }
+    
+    .heading {
+        font-size: 20px;
+        line-height: 24px;
+    }
+    
+    .description {
+        font-size: 13px;
+        line-height: 24px;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 480px) {
+    .All_content {
+        padding: 10px 15px;
+    }
+    
+    .main_Boundry {
+        padding: 5px;
+    }
+    
+    .sections {
+        margin: 1.5rem 0px;
+        gap: 1rem;
+    }
+    
+    .sections img {
+        height: 15rem;
+        object-fit: cover;
+    }
+    
+    .right_Side {
+        gap: 2.5rem;
+        margin: 0.5rem 0;
+    }
+    
+    .right_Side img {
+        height: 16rem;
+    }
+    
+    .date {
+        padding: 10px 20px;
+        font-size: 11px;
+    }
+    
+    .heading {
+        font-size: 18px;
+        line-height: 22px;
+    }
+    
+    ul {
+        flex-wrap: wrap;
+        gap: 0.4rem;
+    }
+    
+    li {
+        font-size: 11px;
+    }
+    
+    .description {
+        font-size: 12px;
+        line-height: 22px;
+    }
+    
+    .buttonstyle {
+        font-size: 14px;
+    }
+    
+    .search-con {
+        height: 3rem;
+        padding: 12px;
+    }
+    
+    .input {
+        height: 1.8rem;
+        font-size: 13px;
+    }
+    
+    .categories_section {
+        gap: 1.5rem;
+    }
+    
+    .types p {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 320px) {
+    .All_content {
+        padding: 8px 10px;
+    }
+    
+    .sections img {
+        height: 12rem;
+    }
+    
+    .right_Side img {
+        height: 14rem;
+    }
+    
+    .date {
+        padding: 8px 15px;
+        font-size: 10px;
+    }
+    
+    .heading {
+        font-size: 16px;
+        line-height: 20px;
+    }
+    
+    .description {
+        font-size: 11px;
+        line-height: 20px;
+    }
+    
+    .buttonstyle {
+        font-size: 13px;
+    }
+    
+    .search-con {
+        height: 2.8rem;
+        padding: 10px;
+    }
+    
+    .types p {
+        font-size: 11px;
+        padding: 6px 8px;
+    }
+}
+
+/* Landscape Mode for Mobile */
+@media (max-height: 600px) and (orientation: landscape) {
+    .sections img {
+        height: 15rem;
+    }
+    
+    .right_Side img {
+        height: 16rem;
+    }
+    
+    .sections {
+        margin: 1rem 0px;
+        gap: 0.8rem;
+    }
+    
+    .right_Side {
+        gap: 2rem;
+    }
 }
