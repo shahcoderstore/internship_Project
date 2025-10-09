@@ -1,5 +1,6 @@
 import React from "react";
-import "../../CSS/HomeCSS/LoanHelp.css"; 
+//import "../../CSS/HomeCSS/LoanHelp.css"; 
+import "../../CSS/HomeCSS/loanHelp.css"; 
 import { FaArrowRight } from "react-icons/fa";
 
 const LoanHelp = () => {
